@@ -60,6 +60,7 @@ Sample scripts and files are also included in the [/scripts/ folder](/scripts/).
 | [HTML To Formatter](https://pnp.github.io/List-Formatting/tools/html-formatter-generator/)| <img width="117" alt="image" src="https://user-images.githubusercontent.com/2797648/170763533-365647e4-63f8-446f-b3b2-561b1e55e929.png"> |  Most developers are used to writing HTML rather than JSON. This tool can help building a formatter from a given HTML. You can even put in some CSS to get inline styles populated. This tool does not recognize expressions, but you can write expression strings in place of any attribute value and it will be put as-is on the generated JSON. |
 | [Flicon - Fluent UI Icon Search](https://www.flicon.io) | <img width="117" alt="image" src="./images/FliCon.png"> |  This tool is using icons from @fluentui The set of icons is always growing. |
 |[SharePoint look book](https://lookbook.microsoft.com/#templates)| <img width="117" alt="image" src="./images/LookBook.png"> | Discover the modern experiences you can build with SharePoint in Microsoft 365. |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 
 ### Which tools should I use?
